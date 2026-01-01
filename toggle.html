@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Toggle Background</title>
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    .bg-image {
+      background-image: url('bg1.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button onclick="toggleBg()">Toggle Background</button>
+
+  <script>
+    function toggleBg() {
+      document.body.classList.toggle("bg-image");
+    }
+  </script>
+
+</body>
+</html>
